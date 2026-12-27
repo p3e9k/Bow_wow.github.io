@@ -1,1 +1,0 @@
-{"name":"larala-rip","version":"0.1.0","private":true,"description":"라라라 R.I.P. 5인 커뮤 웹게임","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
