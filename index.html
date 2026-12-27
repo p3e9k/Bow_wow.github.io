@@ -457,6 +457,38 @@ img{user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
 .control-deck .deck-panel {pointer-events:none;}
 .control-deck .deck-panel.deck-link {pointer-events:auto!important;cursor:pointer!important;touch-action:manipulation;}
 .control-deck .deck-panel.deck-link:hover {filter:brightness(1.2);outline:2px solid #7ce6c2;outline-offset:-2px;}
+</style><style>.pairState{line-height:1.85;color:#c7bcd6}.pairState b,.aliasText{color:#93dbcb}.aliasText:not([hidden]){display:block}.aliasText{font:12px/1.7 monospace;margin-bottom:12px}
+.aliasBtn{background:none;border:none;color:inherit;font:inherit;cursor:pointer;padding:0;border-bottom:1px dashed #edb468}
+.aliasBtn small{font:10px monospace;color:#91d6c5}
+.flicker{animation:signalCut .35s steps(2)}
+@keyframes signalCut{25%,75%{text-shadow:4px 0 #f45,-4px 0 #4ed;transform:translateX(2px)}}
+.popup-window.pulseFile{width:min(665px,38%);height:min(525px,calc(100% - 14px))}
+.pulseFile .popup-body{padding:12px 14px}
+.pulseFile .theme-strip{padding:4px 0;margin-bottom:10px}
+.pulseFile .profile{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.pulseFile .filemeta{display:block;padding:7px 0}
+.pulseFile .filemeta b{display:block;margin-bottom:4px}
+.pulseFile .heading{font-size:clamp(16px,1.6vw,23px);overflow-wrap:anywhere}
+.pulsePhoto{position:sticky;top:0;min-width:0}
+.pulsePhoto .portrait{height:clamp(142px,calc(100dvh - 360px),285px)}
+.ocPulse{--trace:#8aead2;display:flex;align-items:center;gap:8px;flex:none;margin-top:7px;padding:6px 9px;border:1px solid #514669;background:#0c091d;color:var(--trace);font:bold 11px/1.2 var(--mono);font-variant-numeric:tabular-nums}
+.ocPulse.cosmic{--trace:#ff807d}
+.ocPulse span{white-space:nowrap}
+.ocPulse span:last-child{min-width:3ch;text-align:right}
+.ocPulse b{font-size:17px}.ocPulse small{display:block;color:#bdb1d0;font-size:8px;letter-spacing:.12em}
+.ocPulse i{width:6px;height:6px;background:currentColor;box-shadow:0 0 6px currentColor;flex:none}
+.ocPulse svg{min-width:0;flex:1;height:35px;overflow:hidden;fill:none;stroke:currentColor;stroke-width:1.45;background:linear-gradient(#9087ae17 1px,transparent 1px),linear-gradient(90deg,#9087ae17 1px,transparent 1px);background-size:10px 9px}
+.ocPulse path{vector-effect:non-scaling-stroke}
+@media(max-width:879px){
+.popup-window.pulseFile{width:min(530px,calc(100% - 16px));height:39%}
+.pulseFile .theme-strip{display:none}
+.pulseFile>.ocPulse{margin:0;border-width:1px 0 0}
+.pulseFile .popup-body{padding:8px}
+.pulseFile .profile{gap:9px;grid-template-columns:40% minmax(0,1fr)}
+.pulseFile .portrait{height:clamp(80px,calc(39dvh - 182px),260px)}
+.pulseFile .heading{margin:5px 0!important}
+}
+@media(prefers-reduced-motion:reduce){.aliasBtn{animation:none}}
 </style></head><body><div class="app"><div class="workspace"><section class="view" id="intro"><div class="intro"><div class="tiny muted">> SECURE CONNECTION // OCEANCUBE NODE 03</div><h1>OCEAN<span class="boot-accent">CUBE</span><span class="boot-84">84</span></h1><p>> OBSERVATION STATUS: ACTIVE<br>> 기록은 열람 중에도 변경될 수 있습니다.</p><div class="loading"><i></i></div><div class="tiny muted" id="bootstatus">SAVING OBSERVATION DATA ...</div><p class="ai-disclosure">해당 사이트의 이미지, 사운드, UI는 전부 AI를 이용해 제작되었습니다.</p><div style="margin-top:26px"><button class="btn primary" id="enter" disabled>CONNECTING...</button></div></div></section><section class="view hidden" id="screen">
   <div class="desktop" id="desktop">
     <div class="desktop-head"><span>OCEANCUBE // CONTROL DECK</span><span>SD-001 / TERMINAL 03 / SECURE</span></div>
@@ -568,7 +600,101 @@ B7에 가져가자 키노곤은 한동안 포장을 들여다봤다. 위험 물�
 
 귀환 시간은 지켰고, 큰 사고도 없었다. 보고서에는 외부 환경 적응 양호라고 적었다. 틀린 말은 아니다. 다만 오늘 내가 확인한 건 적응 능력만이 아니었다. 키노곤이 무엇을 보고 좋아하는지, 무슨 말에 걸음을 멈추는지, 내 옆에서 얼마나 자연스럽게 웃는지를 계속 살피고 있었다. 감시라고 부르기에는 시선이 너무 오래 머물렀다.
 
-돌아오는 길에 놈이 다음에도 나올 수 있냐고 물었다. 상부 허가가 있어야 한다고 대답했다. 그건 사실이다. 하지만 다음에 또 같이 나오고 싶냐는 질문이었다면, 나는 아마 다르게 대답했을 것이다.`}
+돌아오는 길에 놈이 다음에도 나올 수 있냐고 물었다. 상부 허가가 있어야 한다고 대답했다. 그건 사실이다. 하지만 다음에 또 같이 나오고 싶냐는 질문이었다면, 나는 아마 다르게 대답했을 것이다.`},
+{date:'2035.12.23',title:'보호관찰 동행 / 근무 조정',tag:'SD-001 · 사후 보고',report:true,confirm:false,diary:`01  업무 처리 내역
+
+금일 오후 교전 보고서 네 건 작성 완료. 장비 반납서 제출. 데이비드가 세 차례 반려한 경위서까지 손봤다. 내 선에서 처리할 건 다 끝냈다. 경위서에 또 손댈 일이 생기면 이번엔 본인이 직접 고쳐 쓰는 편이 빠르겠다.
+
+평소보다 일찍 처리한 데 별다른 지시는 없었다. 24일 당일에 업무가 넘어오면 외출 시간이 밀린다. 먼저 치워 뒀다. 옆자리에서 카즈마가 내 이마에 손을 대려다 손등을 한 대 맞았다. 근무 태도 하나로 환자 취급까지 받아 본 건 처음이다.
+
+02  외출 계획
+
+동행 대상 K-000. 주간 쇼핑, 야간 전망대 방문 예정. 전일 용산에서 복귀하기 전 대상과 협의했다. 쇼핑은 본인 요청이다. 어제 돌아다닌 게 꽤 마음에 들었던 모양이다. 내 쪽도 이견 없었다.
+
+야간 일정 중 대상의 시야를 공유할 가능성이 있다. 대상의 설명에 따르면 일루미네이션이 우주만큼 밝고 또 그만큼 검게 보인다고 한다. 설명은 거기서 끝났다. 알아먹을 수가 있어야지. 멀미 여부를 물어보다가 그냥 보겠다고 했다. 먼저 제 눈으로 보는 걸 보여 주겠다는데 그 정도는 감수할 만하다.
+
+03  결재 확인
+
+18시 근무표 게시. 24일 근무란 공란 확인. 휴무 사유는 보호관찰 동행(야간). 팀장 서명 옆에 VEIN 명의로 사고 방지 당부가 한 줄 붙었다. 평소보다 성실하게 일한 보람이 있다. 내일 사고가 터지면 나부터 열받을 판이다.
+
+04  비고
+
+신청서에 올릴 사유를 어제 단말기에 미리 적어 뒀다. 뻔한 문구 한 줄 쓰는 데 세 번을 지웠다. 오늘은 남들 다 확인하고 간 근무표 앞에 혼자 서서 내 이름 옆 빈칸을 몇 번 더 봤다.
+
+사유는 이쪽에 정확히 적어 둔다. 내가 하루를 통째로 비운 건 키노곤하고 데이트할 작정이었기 때문이다.`},
+{date:'2035.12.24',title:'시간의 모서리 / 본체 접촉',tag:'SD-001 · 관찰 보고 Ⅰ',report:true,confirm:false,diary:`01  합류 및 이동
+
+10시 52분경 테미스 한국본부 1층 로비에서 K-000과 합류했다. B7로 내려가던 중 집결 장소 변경 통보를 받았다. 대상은 성인 여성의 외형을 취하고 있었다. 중단발에 니트, 치마, 부츠 착용. 식별이 늦었다. 사전에 고지 좀 해 두면 어디가 덧나나.
+
+이미 다른 사람이 연락처를 물어봤다고 한다. 내 회색 머플러를 둘러 줬다. 추위는 저놈이 알아서 견딘다. 남들 보라고 해 둔 거다.
+
+13시경 여의도 백화점 이동. 버건디색 코트 한 벌을 내 카드로 결제했다. 직원이 대상을 내 여자친구로 지칭한 횟수 총 세 차례. 세 번 다 정정하지 않았다. 횟수는 키노곤이 셌다.
+
+02  본체 확인
+
+19시 16분경 여의도 골목의 예각을 통해 균열 경계로 진입했다. 대상이 투영을 거두고 본체를 드러냈다. 대형 사냥개 형상. 검은 털, 해골 모양의 가면, 안쪽에서 소용돌이치는 붉은 눈을 확인했다. 크기는 측정하지 못했다. 발치에 벗어 둔 옷이 있었다. 낮에 사 준 코트까지 각을 잡아 개 놨다. 덩치가 그만한 놈이 그 짓을 했다고 생각하니 맥이 좀 풀렸다.
+
+들고 있던 짐을 내려놓고 내가 먼저 접근했다. 양손으로 털을 헤치고 이마를 댔다. 대상이 몸을 웅크려 나를 감쌌다. 압박으로 인한 부상 없음. 접촉 중 강한 박동을 확인했다. 처음엔 내 심장인 줄 알았다. 저놈 가슴 쪽에서 났다. 이 정도로 세게 뛰는 건 처음 들었다.
+
+03  상호 합의 사항
+
+금일에 한해 규칙 위반이 면책된다고 했다. 하루로 끝내기엔 아까웠다. 내년에도 볼 의사가 있다고 밝혔다. 그다음 해까지 얘기한 건 내 쪽이다.
+
+키노곤은 내가 다음을 기약하는 말을 쓸 때가 좋다고 했다. 원래 아껴 쓰는 말이다. 약속을 해 놓고 한쪽이 없어지면 남은 놈만 그날을 기억한다. 그 꼴을 또 겪긴 싫다.
+
+앞으로는 나도 자주 쓰기로 했다. 대신 다음을 약속한 쪽은 반드시 올 것. 대상 동의 확인.
+
+21시 31분 현실 복귀. 머플러를 다시 묶어 주고 전망대로 이동했다.`},
+{date:'2035.12.24',title:'21시 46분 / 관계 변경',tag:'SD-001 · 관찰 보고 Ⅱ',report:true,confirm:true,diary:`01  사전 정정
+
+21시 34분경 K-000이 내 사생활에 관한 소문의 사실 여부를 물었다. 직접 부인했다. 여태껏 그냥 뒀다. 그런 소문 하나면 어지간한 놈들은 알아서 거리를 뒀고 나도 일일이 상대할 수고를 덜었다.
+
+덕분에 정작 해명할 일이 생기니 더럽게 억울했다. 현재 따로 만나는 사람 없음. 단속할 만한 상대도 없음. 앞으로 단속할 일이 생기면 키노곤이 알아서 해도 된다고 했다. 방법까지 일임했다.
+
+02  관계 변경 경위
+
+TKH타워 50층 옥상. 게이트 승인으로 출입이 통제된 상태였다. 당초 고백할 계획으로 잡아 둔 장소다. 도착해서 프러포즈 시기부터 내년으로 잡았다. 순서가 좀 틀어졌다.
+
+부모님과 전 파트너 얘기를 꺼냈다. 한번 쥐었던 걸 잃고 나니 그 뒤로는 내가 먼저 손을 놨다. 남들이 내 얘기를 어떻게 떠들든 내버려 둔 것도, 다시 보자는 인사를 웬만해선 입 밖에 안 낸 것도 같은 이유다.
+
+키노곤한테는 그 버릇이 통하지 않았다. 손을 놓으려고 아래를 보면 그때마다 허리에 꼬리가 감겨 있었다.
+
+좋아하는 쪽은 나라고 밝혔다. 사적으로 교제할 의사가 있는지 물었다. 키노곤은 내 판단력에 의문을 표했다. 여기까지는 예상했다. 뒤이어 나온 호칭 두 개 중 하나는 기각했다. 내 키가 188이다. 내 가슴팍에 대고 나를 꼬맹이 취급하는 건 아무래도 무리다.
+
+21시 46분. 교제 의사를 재차 확인했고 명확한 승낙을 받았다. 시각은 내가 기억하려고 분 단위까지 적었다.
+
+03  외부 사용 성명 확인
+
+22시 29분경 자택에서 조모와 통화 중 대상이 기소견이라는 이름을 사용했다. 조모가 걱정할 것을 감안해 직접 정한 이름이다. 나도 그 자리에서 처음 들었다. 남자친구보다 우리 할머니가 먼저 알았다.
+
+그간 나는 성명란에 꼬박꼬박 KINOGON이라고 썼다. 분류명인 줄 알면서도 그랬다. 서류를 그만큼 써 대고도 정작 이름 하나 물어볼 생각을 못 했다.
+
+손바닥을 펴게 했다. 전에 내가 인수 서명한 자리 옆에 한 획씩 적었다. 다 쓴 뒤 소견이가 손을 쥐었다. 그 위로 내 손을 덮었다.`},
+{date:'2035.12.25',title:'크리스마스 / 귀가 후 관찰',tag:'SD-001 · 관찰 보고',report:true,confirm:false,diary:`01  기상 시 상태
+
+07시 42분 기상. 좌측 팔 감각 저하. 원인은 밤새 내 팔을 베고 잔 키노곤으로 확인했다. 벽 쪽에 따로 내준 꽃무늬 베개는 멀쩡했다. 취침 전 확보한 반 뼘가량의 간격도 소용없었다. 귀 한쪽은 눌려 접혀 있었고 꼬리는 내 허리와 다리에 감겨 있었다.
+
+먼저 깨도 자리를 비우지 않기로 했다. 약속대로 뒀다. 팔 하나 빼겠다고 자는 놈 깨우기도 뭣했다.
+
+07시 46분경 대상 기상. 소견이 이름으로 크리스마스 인사를 건넸다. 돌아온 인사에는 내 성까지 붙어 있었다. 아침에 눈을 떠서 누가 내 이름을 불러 주는 건 할머니 댁에서나 있던 일이다. 출석 부르냐고 핀잔부터 줬다. 괜한 짓이었다.
+
+02  외출 및 귀가
+
+백화점에서 조모에게 드릴 목도리와 소견이 신발을 구입했다. 나는 장갑 한 켤레를 받았다. 소견이 장갑은 다음에 사기로 했다.
+
+21시 12분경 자택 앞 골목 진입. 눈이 내려 상자 밑에 엉겨 붙었다. 한 손에는 짐을 들고 있었다. 나머지 한 손에 낀 장갑은 이로 물어 벗었다. 맨손으로 소견이 손에 깍지를 끼고 코트 주머니에 넣었다.
+
+그걸 보고 멋있다고 했다. 짐을 내려놓는 것보다 이쪽이 효율적이라고 설명했다. 말이 길어졌다. 사실 짐은 그대로 들고 장갑 낀 채 손을 잡으면 그만이었다. 내가 맨손으로 잡고 싶었다.
+
+03  자택 내 특이사항
+
+21시 34분경 우유에 코코아를 타 줬다. 소견이 잔을 불어 식히다가 내 걸 그대로 마셨다. 혀를 뎄다. 대상의 차가운 손끝이 닿은 직후 통증 소실. 시간 역행 여부는 확인하지 못했다. 혀 좀 데인 걸로 규칙 건드리지 말라고 주의를 줬다. 고맙다는 말은 뒤늦게 했다.
+
+23시 47분경 취침 시도. 손목 위에 얹힌 꼬리가 내 맥을 짚고 있었다. 박동이 시끄러워 치우라고 했더니 그게 좋다는 반응이 돌아왔다. 곧 뒷머리를 잡아당겨 나를 제 품에 안았다. 자세가 영 안 나와서 무릎을 반쯤 접었다.
+
+어제 균열 안에서 들은 소리가 생각나 가슴에 귀를 대 봤다. 한참 들어야 겨우 짚일 정도로 조용했다. 내 쪽은 여전히 시끄러웠다.
+
+내일 할머니 댁에 같이 간다. 곤란한 질문은 내가 받기로 했다.`}
 ];
 const relationCycles=[
 ['SD-001: “출근했다. 오늘은 얌전히 있어.”','K-000: “응. 네 발소리 기다렸어.”'],
@@ -593,10 +719,10 @@ let current='home',historyStack=[],timers=[],sound=true,audioCtx=null;
 let activeWin=null,topZ=20,windowSerial=0;
 const windowList=[];
 function $(id){return (activeWin?.querySelector('#'+id))||document.getElementById(id)}
-function activateWindow(w){if(!w||!w.isConnected)return;setTimeout(syncBirthdayMusic,0);w.classList.remove("minimized");activeWin=w;current=w._path;historyStack=w._history;timers=w._timers;topZ++;w.style.zIndex=topZ;document.querySelectorAll('.popup-window').forEach(x=>x.classList.toggle('active',x===w));updateTaskbar()}
+function activateWindow(w){if(!w||!w.isConnected)return;setTimeout(syncBirthdayMusic,0);const restored=w.classList.contains("minimized");w.classList.remove("minimized");if(restored&&w._pulse){placePulse(w);wakePulse()}activeWin=w;current=w._path;historyStack=w._history;timers=w._timers;topZ++;w.style.zIndex=topZ;document.querySelectorAll('.popup-window').forEach(x=>x.classList.toggle('active',x===w));updateTaskbar()}
 function later(fn,ms){const owner=activeWin;const id=setTimeout(()=>{if(owner?.isConnected)fn()},ms);if(owner)owner._timers.push(id);return id}
 function clearEffects(){if(!activeWin)return;activeWin._timers.forEach(clearTimeout);activeWin._timers=[];timers=activeWin._timers}
-function setScreen(title,status,body){if(!activeWin)return;const w=activeWin;w.querySelector('.window-label').textContent=title;w._taskName=title.split('//')[0].trim();updateTaskbar();w.querySelector('.window-status').textContent=status;w.querySelector('.popup-body').innerHTML=body;w.querySelector('.popup-crumb').textContent='ROOT / '+current.toUpperCase().replace(':',' / ');w.querySelector('.popup-back').classList.toggle('hidden',historyStack.length===0)}
+function setScreen(title,status,body){if(!activeWin)return;const w=activeWin;if(w._pulse){w._pulse.bar.remove();w._pulse=null;w.classList.remove('pulseFile');w.style.left=Math.min(w.offsetLeft,Math.max(0,pulseArea.clientWidth-w.offsetWidth-4))+'px';w.style.top=Math.min(w.offsetTop,Math.max(0,pulseArea.clientHeight-w.offsetHeight-4))+'px'}if(current.startsWith('profile:')||current.startsWith('diary:'))w.querySelector('.popup-body').scrollTop=0;w.querySelector('.window-label').textContent=title;w._taskName=title.split('//')[0].trim();updateTaskbar();w.querySelector('.window-status').textContent=status;w.querySelector('.popup-body').innerHTML=body;w.querySelector('.popup-crumb').textContent='ROOT / '+current.toUpperCase().replace(':',' / ');w.querySelector('.popup-back').classList.toggle('hidden',historyStack.length===0)}
 
 // Birthday chiptune — public-domain birthday melody, synthesized in Web Audio.
 let birthdayMusicTimer=null,birthdayMusicIndex=0,birthdayMusicVoices=[];
@@ -623,6 +749,7 @@ function stopBirthdayMusic(){
  birthdayMusicVoices.splice(0).forEach(o=>{try{o.stop()}catch(e){}});
 }
 function startBirthdayMusic(){
+ if(oceanGain)updateOcean();
  if(!sound||!siteMusicUnlocked||!birthdayWindowsVisible()||birthdayGameRunning()||birthdayMusicTimer!==null)return;
  try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume?.()}catch(e){return}
  stopAmbient();if(oceanGain)updateOcean();
@@ -648,16 +775,97 @@ function closeWindow(){if(!activeWin)return;const w=activeWin;if(w.classList.con
 function updateTaskbar(){const host=document.getElementById('taskItems');if(!host)return;host.replaceChildren();windowList.filter(w=>w.isConnected).forEach(w=>{const b=document.createElement('button');b.type='button';b.className='task-item'+(w===activeWin&&!w.classList.contains('minimized')?' selected':'');b.textContent='▣ '+(w._taskName||'FILE');b.title=w._taskName||'FILE';b.addEventListener('click',()=>{if(w===activeWin&&!w.classList.contains('minimized')){w.classList.add('minimized');if(w._path==='birthday'||w._path==='birthday-art')setTimeout(syncBirthdayMusic,0);activeWin=null;const next=[...windowList].reverse().find(x=>x!==w&&!x.classList.contains('minimized'));if(next)activateWindow(next);else updateTaskbar()}else activateWindow(w)});host.append(b)})}
 function minimizeWindow(){if(!activeWin)return;const w=activeWin;if(w.classList.contains('tape-window')){stopTape();if(w._tape)w._tape.playing=false;tapePaint(w)}if(w._bullet){stopBulletBgm();setTimeout(playSiteMusic,0)}w.classList.add('minimized');activeWin=null;const next=[...windowList].reverse().find(x=>x!==w&&x.isConnected&&!x.classList.contains('minimized'));if(next)activateWindow(next);else updateTaskbar()}
 function showDesktop(){windowList.forEach(w=>w.classList.add('minimized'));activeWin=null;updateTaskbar();setTimeout(syncBirthdayMusic,0)}
-function setupDrag(w){const bar=w.querySelector('.popup-bar');let drag=null;bar.addEventListener('pointerdown',e=>{if(e.target.closest('button')||e.button!==0)return;activateWindow(w);const area=document.getElementById('windowArea'),r=w.getBoundingClientRect(),a=area.getBoundingClientRect();drag={id:e.pointerId,dx:e.clientX-r.left,dy:e.clientY-r.top};bar.setPointerCapture(e.pointerId);e.preventDefault()});bar.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const a=document.getElementById('windowArea').getBoundingClientRect();const maxX=Math.max(0,a.width-w.offsetWidth),maxY=Math.max(0,a.height-35);w.style.left=Math.max(0,Math.min(maxX,e.clientX-a.left-drag.dx))+'px';w.style.top=Math.max(0,Math.min(maxY,e.clientY-a.top-drag.dy))+'px'});const stop=e=>{if(drag&&e.pointerId===drag.id)drag=null};bar.addEventListener('pointerup',stop);bar.addEventListener('pointercancel',stop)}
+function setupDrag(w){const bar=w.querySelector('.popup-bar');let drag=null;bar.addEventListener('pointerdown',e=>{if(e.target.closest('button')||e.button!==0)return;activateWindow(w);const area=document.getElementById('windowArea'),r=w.getBoundingClientRect(),a=area.getBoundingClientRect();drag={id:e.pointerId,dx:e.clientX-r.left,dy:e.clientY-r.top};bar.setPointerCapture(e.pointerId);e.preventDefault()});bar.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const a=document.getElementById('windowArea').getBoundingClientRect();const maxX=Math.max(0,a.width-w.offsetWidth),maxY=Math.max(0,a.height-(w._pulse?w.offsetHeight:35));w.style.left=Math.max(0,Math.min(maxX,e.clientX-a.left-drag.dx))+'px';w.style.top=Math.max(0,Math.min(maxY,e.clientY-a.top-drag.dy))+'px'});const stop=e=>{if(drag&&e.pointerId===drag.id)drag=null};bar.addEventListener('pointerup',stop);bar.addEventListener('pointercancel',stop)}
 function openDeckRecord(path){if(typeof clickSound==='function')try{clickSound()}catch(e){};openDesktop(path.startsWith('profile:')?'subjects':path);if(path.startsWith('profile:'))navigate(path);}
+const ocKey='oceancube.20351224.2146';
+let confirmed=false;
+try{confirmed=localStorage.getItem(ocKey)==='yes'}catch{}
+function updateRelationship(){
+ document.querySelectorAll('.pairState').forEach(el=>{
+ el.innerHTML=confirmed?'<s>UNCONFIRMED</s> <b>CONFIRMED</b><br>교제 확정 · 2035.12.24 21:46<br>양측 동의 확인 / 변경 불가':'DEPENDENCY: UNCONFIRMED';
+ });
+}
+function confirmPair(){
+ confirmed=true;
+ try{localStorage.setItem(ocKey,'yes')}catch{}
+ updateRelationship();
+}
+function aliasToggle(btn){
+ const next=btn.getAttribute('aria-expanded')!=='true';
+ btn.setAttribute('aria-expanded',String(next));
+ btn.querySelector('b').textContent=next?'기소견':'KINOGON';
+ btn.nextElementSibling.hidden=!next;
+ btn.classList.remove('flicker');void btn.offsetWidth;btn.classList.add('flicker');
+}
+// Each profile has a local pulse. Only visible windows of the other subject count.
+const pulseArea=document.getElementById('windowArea');
+const pulseStill=matchMedia('(prefers-reduced-motion: reduce)');
+function pulseTarget(kin,rect,others,range){
+ let nearest=Infinity;
+ for(const b of others){
+  const dx=Math.max(0,rect.left-b.right,b.left-rect.right);
+  const dy=Math.max(0,rect.top-b.bottom,b.top-rect.bottom);
+  nearest=Math.min(nearest,Math.hypot(dx,dy));
+ }
+ const t=Math.max(0,1-nearest/range);
+ return (kin?36:72)+(kin?96:40)*t*t*(3-2*t);
+}
+function mountPulse(w,kin){
+ w.classList.add('pulseFile');
+ const photo=w.querySelector('.portrait'),col=document.createElement('div');
+ col.className='pulsePhoto';photo.before(col);col.append(photo);
+ const bar=document.createElement('div');
+ bar.className='ocPulse'+(kin?' cosmic':'');
+ bar.title='두 프로필 창을 가까이 옮기면 심박이 상승합니다.';
+ bar.innerHTML='<span>'+ (kin?'K-000':'SD-001')+'<small>PULSE</small></span><svg aria-hidden="true" viewBox="0 0 190 42" preserveAspectRatio="none"><path d="'+[0,1,2,3].map(n=>'M'+(n*95)+' 23h12q5 -7 10 0h8l4 6 5 -26 5 35 5 -15h8q8 -15 16 0h22').join(' ')+'"/></svg><i aria-hidden="true"></i><span><b>'+(kin?36:72)+'</b><small>BPM</small></span>';
+ col.append(bar);
+ w._pulse={kin,bar,col,bpm:kin?36:72,phase:kin ? .45 : 0,path:bar.querySelector('path'),num:bar.querySelector('b'),dot:bar.querySelector('i')};
+ placePulse(w,true);
+ wakePulse();
+}
+function placePulse(w,initial=false){
+ if(!w._pulse||w.classList.contains('minimized')||!pulseArea.clientWidth)return;
+ const {kin,bar,col}=w._pulse;
+ const width=pulseArea.clientWidth,height=pulseArea.clientHeight,vertical=matchMedia('(max-width:879px)').matches;
+ if(vertical){if(bar.parentNode!==w)w.append(bar)}
+ else if(bar.parentNode!==col)col.append(bar);
+ const x=width-w.offsetWidth,y=height-w.offsetHeight;
+ const left=initial?(vertical?Math.min(100,x-6):kin?x-10:Math.min(160,width*.11)):w.offsetLeft;
+ const top=initial?(vertical&&kin?y-6:Math.min(32,y/2)):w.offsetTop;
+ w.style.left=Math.max(0,Math.min(x,left))+'px';
+ w.style.top=Math.max(0,Math.min(y,top))+'px';
+}
+let pulseFrame=0,lastPulse=0;
+function wakePulse(){if(!pulseFrame)pulseFrame=requestAnimationFrame(drawPulse)}
+function drawPulse(now){
+ pulseFrame=0;
+ const files=windowList.filter(w=>w._pulse&&w.isConnected&&!w.classList.contains('minimized'));
+ if(!files.length){lastPulse=0;return}
+ wakePulse();
+ if(now-lastPulse<32)return;
+ const dt=Math.min(.1,(now-lastPulse)/1000);lastPulse=now;
+ const rects=files.map(w=>w.getBoundingClientRect());
+ const range=Math.max(70,Math.min(340,pulseArea.clientWidth<880?pulseArea.clientHeight*.2:pulseArea.clientWidth*.12));
+ files.forEach((w,i)=>{
+  const p=w._pulse;
+  const target=pulseTarget(p.kin,rects[i],rects.filter((_,j)=>files[j]._pulse.kin!==p.kin),range);
+  p.bpm+=(target-p.bpm)*(1-Math.exp(-dt*(target>p.bpm?3.5:1.7)));
+  const value=String(Math.round(p.bpm));
+  if(p.num.textContent!==value)p.num.textContent=value;
+  p.phase=(p.phase+dt*p.bpm/60)%1;
+  p.path.setAttribute('transform','translate('+(-95*(pulseStill.matches?0:p.phase))+',0)');
+  p.dot.style.opacity=pulseStill.matches?1:.28+.72*Math.exp(-p.phase*8);
+ });
+}
+window.addEventListener('resize',()=>windowList.forEach(w=>placePulse(w)));
 function render(){
  if(current==='home'){return}
  if(current==='subjects'){setScreen('01 // PERSONNEL FILES','2 ITEMS',`<h2 class="heading">PERSONNEL DIRECTORY</h2><p class="sub">등록된 인원 및 관리 대상</p><div class="filelist"><button class="fileitem" onclick="navigate('profile:seo')"><span class="ficon blue">▣</span><span><span class="fname">SD-001 // SEO DOHYEOK</span><span class="fdesc">관리 감독관 · LEVEL 03</span></span><span class="arrow">↗</span></button><button class="fileitem" onclick="navigate('profile:kin')"><span class="ficon red">▣</span><span><span class="fname">K-000 // KINOGON</span><span class="fdesc">특급 이형 · 조건부 격리</span></span><span class="arrow">↗</span></button></div>`);return}
- if(current.startsWith('profile:')){const kin=current.endsWith('kin');setScreen(kin?'K-000 // CONTAINMENT FILE':'SD-001 // PERSONNEL FILE',kin?'SIGNAL: UNSTABLE':'CAM 04 // LIVE',`<div class="theme-strip ${kin?'cosmos':'ocean'}"><span class="big-index">${kin?'000':'001'}</span><svg class="theme-symbol" viewBox="0 0 60 48" fill="none"><circle cx="30" cy="24" r="16" stroke="${kin?'#FF0000':'#1C43FF'}"/><ellipse cx="30" cy="24" rx="27" ry="8" transform="rotate(-20 30 24)" stroke="#e7e0d5"/>${kin?'<path d="M30 1v46M7 24h46" stroke="#FF0000" stroke-opacity=".5"/>':'<path d="M4 27q7-9 14 0t14 0t14 0t14 0" stroke="#1C43FF" stroke-width="2"/>'}</svg><span>${kin?'OUTER SPACE / NON-EUCLIDEAN':'DEEP SEA / OBSERVATION'}<br>${kin?'UNAUTHORIZED CELESTIAL BODY':'BATHYMETRIC SUPERVISION'}</span></div><div class="profile"><div class="portrait ${kin?'glitch':'cctv'}" id="portrait">${kin?'':'<span class="cam">● REC / CAM 04</span>'}<img src="${kin?kinImage:seoImage}" alt="${kin?'키노곤':'서도혁'}"></div><div><div class="tiny ${kin?'red':'blue'}">${kin?'SUBJECT / K-000':'PERSONNEL / SD-001'}</div><h2 class="heading" style="margin:9px 0 18px">${kin?'KINOGON':'SEO DOHYEOK'}</h2><div class="filemeta"><b>CLASSIFICATION</b><span>${kin?'특급 이형':'관리 감독관'}</span></div><div class="filemeta"><b>STATUS</b><span>${kin?'조건부 유지':'LEVEL 03 / ACTIVE'}</span></div><div class="filemeta"><b>RECORD</b><span>${kin?'대상은 서도혁의 목소리에 반응한다. 녹취에는 없는 발화가 열람 화면에 나타난다.':'대상과 접촉한 뒤 보고서의 시간 순서가 반복적으로 어긋났다. 수정할수록 더 많은 문장이 바뀌었다. 당분간 원본을 보존한다.'}</span></div>${kin?'<div class="tiny muted" style="margin-top:15px">K-000</div><div class="whisper" id="whisper" aria-live="polite"></div>':''}</div></div>`);if(kin){later(()=>$('portrait')?.classList.add('reveal'),250);later(()=>{const e=$('whisper');if(e){e.textContent='난 기록 안에 있는 게 아니야. 네가 읽으니까 여기 있는 거지.';e.classList.add('show')}},3100)}return}
+ if(current.startsWith('profile:')){const kin=current.endsWith('kin');setScreen(kin?'K-000 // CONTAINMENT FILE':'SD-001 // PERSONNEL FILE',kin?'SIGNAL: UNSTABLE':'CAM 04 // LIVE',`<div class="theme-strip ${kin?'cosmos':'ocean'}"><span class="big-index">${kin?'000':'001'}</span><svg class="theme-symbol" viewBox="0 0 60 48" fill="none"><circle cx="30" cy="24" r="16" stroke="${kin?'#FF0000':'#1C43FF'}"/><ellipse cx="30" cy="24" rx="27" ry="8" transform="rotate(-20 30 24)" stroke="#e7e0d5"/>${kin?'<path d="M30 1v46M7 24h46" stroke="#FF0000" stroke-opacity=".5"/>':'<path d="M4 27q7-9 14 0t14 0t14 0t14 0" stroke="#1C43FF" stroke-width="2"/>'}</svg><span>${kin?'OUTER SPACE / NON-EUCLIDEAN':'DEEP SEA / OBSERVATION'}<br>${kin?'UNAUTHORIZED CELESTIAL BODY':'BATHYMETRIC SUPERVISION'}</span></div><div class="profile"><div class="portrait ${kin?'glitch':'cctv'}" id="portrait">${kin?'':'<span class="cam">● REC / CAM 04</span>'}<img src="${kin?kinImage:seoImage}" alt="${kin?'키노곤':'서도혁'}"></div><div><div class="tiny ${kin?'red':'blue'}">${kin?'SUBJECT / K-000':'PERSONNEL / SD-001'}</div><h2 class="heading" style="margin:9px 0 18px">${kin?'<button type="button" class="aliasBtn" onclick="aliasToggle(this)" aria-expanded="false"><b>KINOGON</b> <small>⇄ NAME</small></button><span class="aliasText" hidden>외부 활동 시 사용 성명 · 최초 확인자 서도혁의 조모</span>':'SEO DOHYEOK'}</h2><div class="filemeta"><b>CLASSIFICATION</b><span>${kin?'특급 이형':'관리 감독관'}</span></div><div class="filemeta"><b>STATUS</b><span>${kin?'조건부 유지':'LEVEL 03 / ACTIVE'}</span></div><div class="filemeta"><b>RECORD</b><span>${kin?'대상은 서도혁의 목소리에 반응한다. 녹취에는 없는 발화가 열람 화면에 나타난다.':'대상과 접촉한 뒤 보고서의 시간 순서가 반복적으로 어긋났다. 수정할수록 더 많은 문장이 바뀌었다. 당분간 원본을 보존한다.'}</span></div>${kin?'<div class="tiny muted" style="margin-top:15px">K-000</div><div class="whisper" id="whisper" aria-live="polite"></div>':''}</div></div>`);mountPulse(activeWin,kin);if(kin){const owner=activeWin;later(()=>owner.querySelector('#portrait')?.classList.add('reveal'),250);later(()=>{const e=owner.querySelector('#whisper');if(e){e.textContent='난 기록 안에 있는 게 아니야. 네가 읽으니까 여기 있는 거지.';e.classList.add('show')}},3100)}return}
  if(current==='logs'){setScreen('02 // INCIDENT LOGS','CHRONOLOGY / 2035',`<h2 class="heading">INCIDENT TIMELINE</h2><p class="sub">날짜 블록을 선택하면 SD-001의 비공개 기록을 열람합니다.</p><div class="timeline-grid">${timelineEntries.map((r,i)=>`<button class="timeline-date" onclick="navigate('diary:${i}')"><time>${r.date}</time><strong>${r.title}</strong><small>${r.tag} ↗</small></button>`).join('')}</div><div class="archive-warning-line">06월 사건은 서도혁의 직접 목격 기록이 아닌, 10월 부임 후 열람한 문서에 근거한 사후 정리입니다. 06.12~10.10 사이 신원 불명 사망 사건은 조사 중이며 날짜가 확정되지 않았습니다.</div>`);return}
- if(current.startsWith('diary:')){const index=Number(current.split(':')[1]),r=timelineEntries[index];setScreen(`SD-001 // ${r.date}`,'PRIVATE / READ ONLY',`<div class="report-mark"><span>PERSONAL JOURNAL / ${r.date}</span><b>${String(index+1).padStart(2,'0')}.</b></div><div class="tiny blue">${r.tag}</div><h2 class="heading" style="margin:12px 0 18px">${r.title}</h2><div class="note incident-diary">${r.diary.replaceAll('███████████████','<span class="redaction" title="REDACTED">███████████████</span>')}</div><div class="footnote"><span>AUTHOR: SD-001</span><span>PERSONAL / NOT FOR DISTRIBUTION</span></div>`);return}
+ if(current.startsWith('diary:')){const index=Number(current.split(':')[1]),r=timelineEntries[index];if(r.confirm)confirmPair();setScreen(`SD-001 // ${r.date}`,'PRIVATE / READ ONLY',`<div class="report-mark"><span>${r.report?'PRIVATE REPORT':'PERSONAL JOURNAL'} / ${r.date}</span><b>${String(index+1).padStart(2,'0')}.</b></div><div class="tiny blue">${r.tag}</div><h2 class="heading" style="margin:12px 0 18px">${r.title}</h2><div class="note incident-diary">${r.diary.replaceAll('███████████████','<span class="redaction" title="REDACTED">███████████████</span>')}</div>${r.confirm?'<p class="aliasText">RELATION 갱신 완료 · 두 프로필 창을 가까이 옮기면 심박이 상승합니다.</p>':''}<div class="footnote"><span>AUTHOR: SD-001</span><span>PERSONAL / NOT FOR DISTRIBUTION</span></div>`);return}
  if(current.startsWith('log:')){const index=Number(current.split(':')[1]),r=records[index];setScreen(`LOG 00${index+1} // ${r.day}`,'READ-ONLY / MONITORED',`<div class="report-mark"><span>ARCHIVE / ${r.day} / MONITORING</span><b>0${index+1}.</b></div><div class="tiny muted">INCIDENT REPORT // ${r.day}</div><h2 class="heading" style="margin:12px 0 18px">${r.title}</h2><div class="note recordline">${r.text}</div><div class="log-ornament" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div style="margin-top:18px"><button class="btn primary" onclick="openTranscript(${index})">▶ 녹취본 확인 / PLAY TRANSCRIPT</button><p class="tiny muted" style="margin-top:9px">RECORDED AUDIO / TEXT RECONSTRUCTION · 별도 플레이어에서 열립니다.</p></div>`);return}
- if(current==='relation'){setScreen('03 // RELATIONSHIP','INTERNAL NOTE',`<div class="tiny muted">UNAUTHORIZED INTERPRETATION // RESTRICTED</div><h2 class="heading" style="margin:12px 0 18px">CONTROL IS NOT<br>THE SAME AS DISTANCE.</h2><div class="note">서도혁은 키노곤을 관리해야 한다. 키노곤은 관리 대상의 범위를 벗어나서는 안 된다.\n\n그러나 대상은 감독관의 판단을 기다리고, 감독관은 대상의 응답을 확인하기 전까지 퇴근하지 않는다. 이것을 충성, 습관, 감시, 혹은 상호 구속 중 무엇으로 분류할지는 아직 결정되지 않았다.</div><div class="relation-extra"><div class="tiny muted">CROSS-REFERENCE / SD-001 × K-000</div><div class="relation-columns"><section><b class="blue">SD-001 / 바다</b><p>감독관. 감시하고 통제해야 하는 사람. 그러나 자신이 떠나기 전 대상의 상태를 확인한다.</p></section><section><b class="red">K-000 / 우주</b><p>조건부 격리 대상. 다른 목소리에는 반응하지 않으면서 서도혁의 호출에는 응답한다.</p></section></div><div class="tiny muted">UNFILED OBSERVATIONS</div><button class="fileitem" onclick="revealRelation(this,0)"><span class="ficon">▤</span><span><span class="fname">RECORD A / 출근</span><span class="fdesc">열람하려면 클릭</span></span></button><button class="fileitem" onclick="revealRelation(this,1)"><span class="ficon">▤</span><span><span class="fname">RECORD B / 퇴근</span><span class="fdesc">열람하려면 클릭</span></span></button><div class="note" id="relationReveal" aria-live="polite">기록을 선택하세요.</div></div><div class="footnote"><span>DEPENDENCY: UNCONFIRMED</span><span>RISK: MUTUAL</span></div>`);return}
+ if(current==='relation'){setScreen('03 // RELATIONSHIP','INTERNAL NOTE',`<div class="tiny muted">UNAUTHORIZED INTERPRETATION // RESTRICTED</div><h2 class="heading" style="margin:12px 0 18px">CONTROL IS NOT<br>THE SAME AS DISTANCE.</h2><div class="note">서도혁은 키노곤을 관리해야 한다. 키노곤은 관리 대상의 범위를 벗어나서는 안 된다.\n\n그러나 대상은 감독관의 판단을 기다리고, 감독관은 대상의 응답을 확인하기 전까지 퇴근하지 않는다. 이것을 충성, 습관, 감시, 혹은 상호 구속 중 무엇으로 분류할지는 아직 결정되지 않았다.</div><div class="relation-extra"><div class="tiny muted">CROSS-REFERENCE / SD-001 × K-000</div><div class="relation-columns"><section><b class="blue">SD-001 / 바다</b><p>감독관. 감시하고 통제해야 하는 사람. 그러나 자신이 떠나기 전 대상의 상태를 확인한다.</p></section><section><b class="red">K-000 / 우주</b><p>조건부 격리 대상. 다른 목소리에는 반응하지 않으면서 서도혁의 호출에는 응답한다.</p></section></div><div class="tiny muted">UNFILED OBSERVATIONS</div><button class="fileitem" onclick="revealRelation(this,0)"><span class="ficon">▤</span><span><span class="fname">RECORD A / 출근</span><span class="fdesc">열람하려면 클릭</span></span></button><button class="fileitem" onclick="revealRelation(this,1)"><span class="ficon">▤</span><span><span class="fname">RECORD B / 퇴근</span><span class="fdesc">열람하려면 클릭</span></span></button><div class="note" id="relationReveal" aria-live="polite">기록을 선택하세요.</div></div><div class="footnote"><span class="pairState" aria-live="polite"></span><span>RISK: MUTUAL</span></div>`);updateRelationship();return}
  if(current==='birthday-art'||current==='transcript'){return}
  if(current==='birthday'){setScreen('11.23 // UNAUTHORIZED CELEBRATION','SD-001 / PRIVATE',`<div class="birthday-banner"><span class="tiny blue">PRIVATE EVENT // NOVEMBER 23</span><div class="birthday-date">11<span>.</span>23</div><div class="birthday-wave">∿ ∿ ∿ ∿ ∿ ∿ ∿ ∿ ∿</div></div><h2 class="heading">생일 축하해, 서도혁.</h2><p class="sub">기록에 없는 하루가 시스템에 등록되었습니다.</p><div class="note birthday-note"><span class="tiny red">[SYSTEM NOTICE] / REGISTRANT UNKNOWN</span><p>대상: SD-001 / 서도혁<br>등록 날짜: 11월 23일<br>승인 상태: 승인되지 않음</p><div class="birthday-dialog"><b>K-000</b><span>생일이라며. 이런 날에는 축하한다고 말하는 거래.</span></div><div class="birthday-dialog seo"><b>SD-001</b><span>……너 그걸 어디서 알았어?</span></div><div class="birthday-dialog"><b>K-000</b><span>네가 태어난 날이잖아. 기억해도 되는 거지?</span></div></div><button class="btn primary" onclick="celebrateBirthday(this)">[ 축하 메시지 수신 ]</button><div id="birthdayResult" class="birthday-result" aria-live="polite"></div><p class="tiny muted" style="margin-top:17px">ARCHIVE NOTE // 이 기록은 11월 23일 자동 표시되며, 언제든 다시 열람할 수 있습니다.</p>`);return}
  if(current==='trash'){setScreen('RECYCLE BIN // RECOVERED AUDIO','3 RECORDINGS',`<h2 class="heading">RECOVERED TRANSCRIPTS</h2><p class="sub">삭제된 데이터 영역에서 복원된 자동 녹취 파일. 선택하면 레트로 플레이어가 별도 창으로 열립니다.</p><div class="filelist">${records.map((r,i)=>`<button class="fileitem" onclick="openTranscript(${i})"><span class="ficon">♫</span><span><span class="fname">REC 00${i+1} // ${r.day}</span><span class="fdesc">${r.title} · TEXT PLAYBACK</span></span><span class="arrow">▶</span></button>`).join('')}</div><div class="tiny muted" style="margin-top:17px">ARCHIVE RECOVERY / READ ONLY / MP3-STYLE TEXT PLAYER</div>`);return}
@@ -704,25 +912,25 @@ function initOcean(){
   const src=audioCtx.createBufferSource();src.buffer=buffer;src.loop=true;
   const low=audioCtx.createBiquadFilter();low.type='lowpass';low.frequency.value=440;
   const high=audioCtx.createBiquadFilter();high.type='highpass';high.frequency.value=75;
-  const gain=audioCtx.createGain();gain.gain.value=0.0001;
+  const gain=audioCtx.createGain();gain.gain.value=.018;
   const lfo=audioCtx.createOscillator();lfo.frequency.value=.095;
   const depth=audioCtx.createGain();depth.gain.value=.012;
   lfo.connect(depth);depth.connect(gain.gain);
-  src.connect(high);high.connect(low);low.connect(gain);gain.connect(audioCtx.destination);
-  src.start();lfo.start();oceanSource=src;oceanGain=gain;oceanLfo=lfo;
+  src.connect(high);high.connect(low);low.connect(gain);const master=audioCtx.createGain();master.gain.value=0;gain.connect(master);master.connect(audioCtx.destination);
+  src.start();lfo.start();oceanSource=src;oceanGain=master;oceanLfo=lfo;
  }catch(e){console.warn('Ocean audio unavailable',e)}
 }
-function updateOcean(){if(!oceanGain||!audioCtx)return;const gameActive=windowList.some(w=>w._bullet?.raf&&w.isConnected);oceanGain.gain.setTargetAtTime(sound&&siteMusicUnlocked&&!gameActive?.018:0,audioCtx.currentTime,.8)}
+function updateOcean(){if(!oceanGain||!audioCtx)return;const gameActive=windowList.some(w=>w._bullet?.raf&&w.isConnected);oceanGain.gain.setTargetAtTime(sound&&siteMusicUnlocked&&!document.hidden&&!gameActive&&!birthdayWindowsVisible()?1.8:0,audioCtx.currentTime,.8)}
 // Quiet original 8-bit ambient: sparse pentatonic notes above procedural surf.
 let ambientTimer=null,ambientStep=0;
 const ambientMelody=[64,null,67,null,71,null,67,null,62,null,64,null,69,null,67,null,64,null,67,null,72,null,71,null,62,null,64,null,67,null,59,null];
 function ambientNote(midi,when,duration=.45,volume=.005){if(!audioCtx||midi==null)return;const osc=audioCtx.createOscillator(),env=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();osc.type='triangle';osc.frequency.value=440*Math.pow(2,(midi-69)/12);filter.type='lowpass';filter.frequency.value=850;env.gain.setValueAtTime(.00001,when);env.gain.linearRampToValueAtTime(volume,when+.025);env.gain.exponentialRampToValueAtTime(.00001,when+duration);osc.connect(filter);filter.connect(env);env.connect(audioCtx.destination);osc.start(when);osc.stop(when+duration+.02)}
 function stopAmbient(){if(ambientTimer!==null){clearInterval(ambientTimer);ambientTimer=null}}
-function startAmbient(){if(ambientTimer!==null||!sound||!siteMusicUnlocked||!audioCtx||document.getElementById('screen').classList.contains('hidden'))return;const tick=()=>{if(!sound||document.hidden||document.querySelector('.popup-window .bullet-stage:not(.bullet-standby) canvas'))return;const n=ambientMelody[ambientStep%ambientMelody.length];ambientStep++;if(n!=null)ambientNote(n,audioCtx.currentTime,.5,.0042);if(ambientStep%8===1)ambientNote(45,audioCtx.currentTime,.9,.0028)};tick();ambientTimer=setInterval(tick,670)}
+function startAmbient(){if(ambientTimer!==null||!sound||!siteMusicUnlocked||!audioCtx||document.getElementById('screen').classList.contains('hidden'))return;const tick=()=>{if(!sound||document.hidden||windowList.some(w=>w._bullet?.raf&&w.isConnected))return;const n=ambientMelody[ambientStep%ambientMelody.length];ambientStep++;if(n!=null)ambientNote(n,audioCtx.currentTime,.5,.0042);if(ambientStep%8===1)ambientNote(45,audioCtx.currentTime,.9,.0028)};tick();ambientTimer=setInterval(tick,670)}
 function playSiteMusic(){
  if(birthdayWindowsVisible()){startBirthdayMusic();return}
  if(!sound||!siteMusicUnlocked||document.getElementById('screen').classList.contains('hidden'))return;
- if(document.querySelector('.popup-window .bullet-stage:not(.bullet-standby) canvas'))return;
+ if(windowList.some(w=>w._bullet?.raf&&w.isConnected))return;
  initOcean();updateOcean();startAmbient();
 }
 function pauseSiteMusic(){stopAmbient();if(oceanGain&&audioCtx)oceanGain.gain.setTargetAtTime(0,audioCtx.currentTime,.35)}
